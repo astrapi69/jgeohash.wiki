@@ -10,10 +10,13 @@ This we can use than to calculate the geohash code like this:
 
 ...
 
-`String geohash = GeoHashUtils.encode(53.5526394, 10.0067103);
+`
+String geohash = GeoHashUtils.encode(53.5526394, 10.0067103);
+
 double [] decoded = GeoHashUtils.decode(geohash);
 
 System.out.println("geohash:"+geohash);
+
 System.out.println(decoded[0]+ ", "+ decoded[1]);`
 ...
 Output:
