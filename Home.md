@@ -20,6 +20,7 @@ System.out.println("geohash:"+geohash);
 System.out.println(decoded[0]+ ", "+ decoded[1]);`
 
 ...
+
 Output:
 geohash:u1x0esywtr81
 53.55263943783939, 10.006710458546877
