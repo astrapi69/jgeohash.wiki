@@ -3,7 +3,7 @@
 Here is an example with Hibernate and hql.
 
 Get all adjacent areas around from the given geohash code:
-(How to create a geohash code you can see in the [Simple example] page.)
+(How to create a geohash code you can see in the [Simple example](https://github.com/astrapi69/jgeohash/wiki/Simple-example) page.)
 ...
 
 
