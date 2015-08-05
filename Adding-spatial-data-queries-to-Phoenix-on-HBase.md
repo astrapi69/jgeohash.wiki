@@ -110,4 +110,7 @@ Where the additional parameters are the lat/lon of the search point and the radi
 
 This all returned results in approximately the one second range using the Phoenix JDBC driver and setting the connection property: phoenix.functions.allowUserDefinedFunctions=true and the corresponding property in hbase-site.xml on the HBase server.  
 
+Additional link:
+https://phoenix.apache.org/udf.html#How_to_write_custom_UDF
+
 Thanks to @threedliteguy for providing this great example.
