@@ -74,3 +74,5 @@ WHERE LEFT(geohash,7) IN
 ('u1x0esy', 'u1x0esz', 'u1x0etp', 'u1x0etn', 'u1x0etj', 'u1x0esv', 'u1x0est', 'u1x0esw, 'u1x0esx');
 ```
 This statement gives all addresses that match with the given geohash codes in the 'in clause'. 
+
+Note: if you use the new jgeohash version 2.x.x you have to use the new class GeoHashExtensions instead of GeoHashUtils.
