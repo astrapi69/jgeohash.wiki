@@ -75,4 +75,6 @@ The second query parameter defines the 'when' question (in this case the start a
 and finally the last query parameter defines the 'where' question.(in this case with the geohash codes)
 
 
-Note: if you use the new jgeohash version 2.x.x you have to use the new class GeoHashExtensions instead of GeoHashUtils.
+## Note
+
+If you use the new jgeohash version 2.x.x you have to use the new class GeoHashExtensions instead of GeoHashUtils.
