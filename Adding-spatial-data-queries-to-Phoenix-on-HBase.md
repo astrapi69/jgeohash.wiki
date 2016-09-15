@@ -120,5 +120,7 @@ https://phoenix.apache.org/udf.html#How_to_write_custom_UDF
 
 Thanks to @threedliteguy for providing this great example.
 
-Note: if you use the new jgeohash version 2.x.x you have to use the new class GeoHashExtensions instead of GeoHashUtils.
+## Note
+
+If you use the new jgeohash version 2.x.x you have to use the new class GeoHashExtensions instead of GeoHashUtils.
 
