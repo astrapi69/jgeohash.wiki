@@ -11,7 +11,7 @@ This we can use than to calculate the geohash code like this:
 ```
 String geohash = GeoHashExtensions.encode(53.5526394, 10.0067103);
 
-double [] decoded = GeoHashUtils.decode(geohash);
+double [] decoded = GeoHashExtensions.decode(geohash);
 
 System.out.println("geohash:"+geohash);
 
@@ -23,20 +23,20 @@ Output:
 geohash:u1x0esywtr81
 53.55263943783939, 10.006710458546877
 
-As we can see we can reverse this process too with the method GeoHashUtils.decode(geohash).
+As we can see we can reverse this process too with the method GeoHashExtensions.decode(geohash).
 
 More interesting it gets if you like to find the neigbors regions from one geohash point. There are 2 methods to get this information:
 
 ```
 geohash = geohash.substring(0, 7);
 
-Map adjacentAreas = GeoHashUtils.getAllAdjacentAreasMap(geohash);
+Map adjacentAreas = GeoHashExtensions.getAllAdjacentAreasMap(geohash);
 
 System.out.println(adjacentAreas);
 
 System.out.println("=======================================");
 
-List aa = GeoHashUtils.getAllAdjacentAreasList(geohash);
+List aa = GeoHashExtensions.getAllAdjacentAreasList(geohash);
 
 System.out.println(aa);
 ```
