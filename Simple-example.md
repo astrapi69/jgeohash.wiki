@@ -9,7 +9,7 @@ If we have an address like
 This we can use than to calculate the geohash code like this:
 
 ```
-String geohash = GeoHashUtils.encode(53.5526394, 10.0067103);
+String geohash = GeoHashExtensions.encode(53.5526394, 10.0067103);
 
 double [] decoded = GeoHashUtils.decode(geohash);
 
